@@ -25,14 +25,12 @@ A personal, structured study repository for improving English speaking, listenin
 English-Fluency/
 ├── README.md
 ├── progress.md
+├── Reading/
+│   └── fire-on-the-mountain.md
 ├── lessons/
-│   ├── day-01.md
-│   ├── day-02.md
-│   └── ...
+│   └── day-01.md … day-16.md
 └── homework/
-    ├── day-01.md
-    ├── day-02.md
-    └── ...
+    └── day-01.md … day-16.md
 ```
 
 - [`lessons/`](lessons/) contains the daily lesson notes.
@@ -53,12 +51,9 @@ English-Fluency/
 
 ## Current Progress
 
-| Day | Date | Topic | Status |
-|---|---|---|---|
-| [Day 01](lessons/day-01.md) | 30 November 2026 | Understanding English from Zero | Completed |
-| [Day 02](lessons/day-02.md) | 1 December 2026 | Building Stronger Sentences | Planned |
+Lesson and homework files are present through **Day 16**. The latest lesson is [Day 16](lessons/day-16.md), with its practice file at [homework/day-16.md](homework/day-16.md).
 
-See [`progress.md`](progress.md) for the complete learning tracker.
+**Tracker reconciliation needed:** [`progress.md`](progress.md) currently records completed work only through Day 10. Days 11–16 are documented in the lesson and homework folders but are not yet reflected in that tracker; update it before relying on its streak, totals, or completion percentage.
 
 ## Learning Routine
 
